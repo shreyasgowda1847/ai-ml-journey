@@ -5,7 +5,7 @@ workers=[["name","age","job","seed","fertile","diesel","date","amount"],["raju",
          ["anju",32,"land worker","rani","supala","32l","12-12-12",321],
          ["msera",21,"land worker","rani","20-20","21l","12-12-12",321],
          ]
-file_path="C:/Users/SMS/ai-ml-journey/01-foundation/workers.csv"
+file_path= "/01-foundation/workers.csv"
 try:
     with open(file_path,"w")as file:
         writer=csv.writer(file)
